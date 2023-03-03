@@ -26,15 +26,7 @@ The Application does:
  8. Prompt the user to select which unit to convert to (Miles, feet or Metres)
  9. Convert the from distance entered into the to distance using the selected units.
 10. Output the distance into the to distance units.     
-11. Output an error message when an invalid distance is entered
-12. Output an error message when an invalid unit choice is entered
-
-### Outstanding Features (>=85%)
-Only one of the the following features is required to achieve an outstanding application
-
-13. A Mobile Phone App version of the distance converter or
-14. A console version that offers a choice of at least 6 different units of length 
-([See Unit Converters](https://www.unitconverters.net/))
+11. Output an error message when an invalid unit choice is entered
 
 ## UML Design
 ### Class Diagram
@@ -63,8 +55,8 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Does not output an error message when an invalid distance is entered.
+2. Offers the user a choice of which unit to convert to and from
+3. Outputs an error when an invalid choice is entered
+4. I would liked to have done a web app
+5. Only limited to Miles, Metres and Feet
