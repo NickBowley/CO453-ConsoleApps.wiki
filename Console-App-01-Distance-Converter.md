@@ -44,9 +44,9 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Distance Converter Screenshot 1](https://user-images.githubusercontent.com/116365231/222719206-8e23731e-6029-4d8a-bc3a-50dfee7c736d.png)
+
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
