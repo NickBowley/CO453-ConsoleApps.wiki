@@ -8,7 +8,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Muscle Builders
 4. BAME: Black, Asian and other minority ethnic groups.
 
-## Basic Features (aprox. 45%)
+## Basic Features App Completes all of these.
 1. Output a heading and a introduction explaining the application
 2. Prompts the use to enter their weight and height.
 3. Calculates and displays their BMI value.
@@ -25,16 +25,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class III | >= 40.0 |
 
 ## Advanced Features (75%)
-4. Allows users a choice of imperial units or metric units        
+4. Allows users a choice of imperial units or metric units  (YES)       
 **Imperial Units:** weight in stones and pounds, height in feet and inches    
 **Metric Units:** weight in Kilograms, height in metres
-5. Calculates and displays their BMI value in imperial or metric.
+5. Calculates and displays their BMI value in imperial or metric. (YES)
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
     * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
-7. Add code to your project so that the use can choose between App01 and App02
-8. Displays a message explaining to BAME groups their extra risks.
-9. Outputs error message when an invalid number is entered
-10. Outputs an error message when an invalid choice is entered
+7. Add code to your project so that the use can choose between App01 and App02 (YES)
+8. Displays a message explaining to BAME groups their extra risks. (YES)
+9. Outputs error message when an invalid number is entered (YES)
+10. Outputs an error message when an invalid choice is entered (YES)
 
 ![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
@@ -42,9 +42,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 11. A Mobile Phone App version of the calculator or
 12. Adding adjustments for BAME, and Children
 
-## Design
-### UML Activity Diagram
-*The student should add an activity diagram here summarising the program activities*
 ### UML Class Diagram (10 Marks)
 ![BMI Diagram](https://user-images.githubusercontent.com/116365231/222768538-f09f4f9f-26e8-4fda-8809-6097b19b0a45.png)
 
@@ -86,8 +83,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - No Web App
+2. Improvement - Choice to make another calculation if asked.
+3. Improvement - Make it easier to read during the operation 
+4. Improvement - Clearer BAME message 
+5. Improvement - Reduce the number of questions when inputting data.
