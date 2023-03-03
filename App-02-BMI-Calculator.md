@@ -61,6 +61,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
        
 ![BMI Calc Screenshot 2](https://user-images.githubusercontent.com/116365231/222760441-c0db7372-929a-479b-801c-01ca23573408.png)
 
+
+![BMI Main](https://user-images.githubusercontent.com/116365231/222767132-e25020a6-4275-4de5-a19d-8eff9f772864.png)
+
     
 ### BMI Chart Used
 
