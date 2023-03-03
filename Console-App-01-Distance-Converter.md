@@ -45,42 +45,21 @@ Only one of the the following features is required to achieve an outstanding app
 ### Screen Shot 1 
 One Sample Conversion with valid data
 
-![Distance Converter Screenshot 1](https://user-images.githubusercontent.com/116365231/222719206-8e23731e-6029-4d8a-bc3a-50dfee7c736d.png)
+
+![Distance Converter Screenshot 1](https://user-images.githubusercontent.com/116365231/222744886-a6ff9684-a386-4a01-8034-b3a22a88883c.png)
+
 
 ### Screen Shot 2 
-Entering an invalid distance. 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
-### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-### Screen Shot 4
-Screen shots showing that the outstanding features are working
+
+![Distance Converter Screenshot 2](https://user-images.githubusercontent.com/116365231/222745341-51e077ee-b909-48ca-a11b-8117fb1059c6.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Distance Converter Unit Test](https://user-images.githubusercontent.com/116365231/222745717-52bd95c2-dfb6-4202-9532-4abddb3584fc.png)
 
-*This screen shot needs replacing by the students own unit testing*
-
-### Valid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
-
-### Invalid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
