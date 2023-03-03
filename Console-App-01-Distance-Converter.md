@@ -41,7 +41,8 @@ Only one of the the following features is required to achieve an outstanding app
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![UML Diagram App01](https://user-images.githubusercontent.com/116365231/222685383-d44b02b8-db35-4394-98ce-54a5ac38ec1d.png)
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
