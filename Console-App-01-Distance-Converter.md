@@ -2,9 +2,9 @@
 ## Description
 This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example it will convert a distance measured in miles into the same distance measured in feet.
 
-## User Requirements 
+## App Functions 
 ### Basic Features (45%)
-The application should:-
+The application does:-
 
 1. Output a heading with the name of the application and the name of the programmer.
 2. Input any valid distance measured in miles
@@ -13,19 +13,19 @@ The application should:-
 5. Input a distance in feet and convert it to miles     
 6. Input a distance in miles and convert it to metres     
 
-The input and output should accept numbers that include the decimal point.     
+The input and output accepts numbers that include the decimal point.     
 This app can use the fact that 1.0 miles is exactly 5280 feet.      
 This app can use the fact that 1.0 miles contains 1609.34 metres     
 
 ### Advanced Features (75%)
 To develop these advanced features the whole application needs to be refactored and needs to make use of a static library class in order to avoid a serious amount of code duplication.
 
-The Application should:
+The Application does:
 
  7. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
  8. Prompt the user to select which unit to convert to (Miles, feet or Metres)
  9. Convert the from distance entered into the to distance using the selected units.
-10. Output the distance in the to distance units.     
+10. Output the distance into the to distance units.     
 11. Output an error message when an invalid distance is entered
 12. Output an error message when an invalid unit choice is entered
 
