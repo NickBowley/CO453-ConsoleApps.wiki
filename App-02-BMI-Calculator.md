@@ -46,7 +46,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 *The student should add an activity diagram here summarising the program activities*
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+![BMI Diagram](https://user-images.githubusercontent.com/116365231/222768538-f09f4f9f-26e8-4fda-8809-6097b19b0a45.png)
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -55,7 +56,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace this example console screen shot*    
+    
 ![BMI Calc Screenshot 1](https://user-images.githubusercontent.com/116365231/222760416-34015cd0-1fad-4082-b1f7-f8de9d39b074.png)
 
        
