@@ -56,14 +56,20 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-    
-![BMI Calc Screenshot 1](https://user-images.githubusercontent.com/116365231/222760416-34015cd0-1fad-4082-b1f7-f8de9d39b074.png)
+    ### BMI Start
+
+![BMI Start](https://user-images.githubusercontent.com/116365231/222774425-19f567e5-7f5a-4445-90c1-a713f24ff9a2.png)
 
        
-![BMI Calc Screenshot 2](https://user-images.githubusercontent.com/116365231/222760441-c0db7372-929a-479b-801c-01ca23573408.png)
+   ### BMI Input
+
+![BMI Input](https://user-images.githubusercontent.com/116365231/222774726-cf4b3901-9476-4136-88dc-67dffd5b6eb4.png)
 
 
-![BMI Main](https://user-images.githubusercontent.com/116365231/222767132-e25020a6-4275-4de5-a19d-8eff9f772864.png)
+  ### BMI Output and BAME
+
+![BMI Output and BAME](https://user-images.githubusercontent.com/116365231/222774867-8fe12042-4090-4f3c-938a-0cfd449322ff.png)
+
 
     
 ### BMI Chart Used
