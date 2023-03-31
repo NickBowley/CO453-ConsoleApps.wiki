@@ -34,14 +34,22 @@ The user can:-
 ## Design
 ### UML: Use Case Diagram 
 *to be replaced by the student*      
-[Example Use Case Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04%20UseCaseDiagram.pdf)
+![image](https://user-images.githubusercontent.com/116365231/229191851-a4597076-38db-4d46-83f2-3b3650ef3d33.png)
+
 
 ### UML: Class Diagram
 *to be replaced by the student*      
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![image](https://user-images.githubusercontent.com/116365231/229187619-d0133720-d08e-4a3f-902c-f8300c158d34.png)
 
 ## Testing
-*Just add a screen shot of the 9 features listed*
+![Remove a post](https://user-images.githubusercontent.com/116365231/229191993-327f0c3b-ec0d-4322-8254-1d068e688354.png)
+![Display a users post](https://user-images.githubusercontent.com/116365231/229192008-e77caba8-effb-4b19-87d0-87c42322643a.png)
+![Commented post](https://user-images.githubusercontent.com/116365231/229192017-47f972b6-7b3b-405e-a9d7-db0c8b63a644.png)
+![Unliked Post](https://user-images.githubusercontent.com/116365231/229192028-232ad2c0-c0f6-42fd-915f-ec245eb31a1c.png)
+![Liked Post](https://user-images.githubusercontent.com/116365231/229192047-3131d7b1-01cf-4400-93b5-a2a3c73013f6.png)
+![Add Photo](https://user-images.githubusercontent.com/116365231/229192054-111a18ba-651c-4407-84a3-67d9a96ed332.png)
+![Adding Post](https://user-images.githubusercontent.com/116365231/229192075-6ffc873d-dab2-422f-9c06-8a74ab2438e4.png)
+
 
 ### Black Box Testing
 *NONE*
