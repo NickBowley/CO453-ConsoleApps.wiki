@@ -42,12 +42,26 @@ The user can:-
 ![image](https://user-images.githubusercontent.com/116365231/229187619-d0133720-d08e-4a3f-902c-f8300c158d34.png)
 
 ## Testing
+
+**Remove a post**
 ![Remove a post](https://user-images.githubusercontent.com/116365231/229191993-327f0c3b-ec0d-4322-8254-1d068e688354.png)
+
+**Display a users post**
 ![Display a users post](https://user-images.githubusercontent.com/116365231/229192008-e77caba8-effb-4b19-87d0-87c42322643a.png)
+
+**Comment on a post**
 ![Commented post](https://user-images.githubusercontent.com/116365231/229192017-47f972b6-7b3b-405e-a9d7-db0c8b63a644.png)
+
+**Unlike a post**
 ![Unliked Post](https://user-images.githubusercontent.com/116365231/229192028-232ad2c0-c0f6-42fd-915f-ec245eb31a1c.png)
+
+**Like a post**
 ![Liked Post](https://user-images.githubusercontent.com/116365231/229192047-3131d7b1-01cf-4400-93b5-a2a3c73013f6.png)
+
+**Add a photo post**
 ![Add Photo](https://user-images.githubusercontent.com/116365231/229192054-111a18ba-651c-4407-84a3-67d9a96ed332.png)
+
+**Add a post**
 ![Adding Post](https://user-images.githubusercontent.com/116365231/229192075-6ffc873d-dab2-422f-9c06-8a74ab2438e4.png)
 
 
@@ -56,8 +70,8 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension - search for post between certain dates
+2. Extension - add the option to return to the main menu for all apps
+3. Extension - Web app version
+4. Extension - See only posts with more than 10 likes
+5. Extension - See Most liked photo posts
