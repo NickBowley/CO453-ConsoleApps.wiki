@@ -42,8 +42,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ****Unit Testing Unsuccessful despite fault finding with Derek. Code looked good but didn't want to run.
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Unit Testing to work (Limitation)
+2.Option to return to edit names (Extention)
+3. Option to return to the main menu to chose a different app (Improvement)
+4. Added the Mean, Median and Maximum grade (improvement made)
+5. Gives all options without request (improvement made)
