@@ -55,13 +55,13 @@ The user can:-
 **Unlike a post**
 ![Unliked Post](https://user-images.githubusercontent.com/116365231/229192028-232ad2c0-c0f6-42fd-915f-ec245eb31a1c.png)
 
-**Like a post**
+### **Like a post**
 ![Liked Post](https://user-images.githubusercontent.com/116365231/229192047-3131d7b1-01cf-4400-93b5-a2a3c73013f6.png)
 
-**Add a photo post**
+### **Add a photo post**
 ![Add Photo](https://user-images.githubusercontent.com/116365231/229192054-111a18ba-651c-4407-84a3-67d9a96ed332.png)
 
-**Add a post**
+### **Add a post**
 ![Adding Post](https://user-images.githubusercontent.com/116365231/229192075-6ffc873d-dab2-422f-9c06-8a74ab2438e4.png)
 
 
