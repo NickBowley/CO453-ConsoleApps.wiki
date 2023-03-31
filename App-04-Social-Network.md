@@ -43,16 +43,16 @@ The user can:-
 
 ## Testing
 
-**Remove a post**
+### **Remove a post**
 ![Remove a post](https://user-images.githubusercontent.com/116365231/229191993-327f0c3b-ec0d-4322-8254-1d068e688354.png)
 
-**Display a users post**
+### **Display a users post**
 ![Display a users post](https://user-images.githubusercontent.com/116365231/229192008-e77caba8-effb-4b19-87d0-87c42322643a.png)
 
-**Comment on a post**
+### **Comment on a post**
 ![Commented post](https://user-images.githubusercontent.com/116365231/229192017-47f972b6-7b3b-405e-a9d7-db0c8b63a644.png)
 
-**Unlike a post**
+### **Unlike a post**
 ![Unliked Post](https://user-images.githubusercontent.com/116365231/229192028-232ad2c0-c0f6-42fd-915f-ec245eb31a1c.png)
 
 ### **Like a post**
